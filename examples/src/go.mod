@@ -5,7 +5,7 @@ go 1.18
 require (
 	github.com/avast/retry-go v3.0.0+incompatible
 	github.com/jpoz/gomeme v0.0.0-20170818233234-d0804994c9b4
-	github.com/sirupsen/logrus v1.9.0
+	github.com/sirupsen/logrus v1.9.1
 	github.com/vrischmann/envconfig v1.3.0
 )
 
